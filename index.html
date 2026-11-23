@@ -156,6 +156,13 @@ input::placeholder{color:#a5a5a5;opacity:1}
 #app-army .check input{width:22px;height:22px;accent-color:var(--bar)}
 #app-army .del{flex:none;width:38px;height:38px;border-radius:8px;border:0;background:none;color:var(--bar);display:grid;place-items:center;padding:0}
 #app-army .del:hover{background:var(--soft)}
+#app-army .ent-btns{display:flex;align-items:center}
+#app-army .ent-btns .del.on{background:var(--soft)}
+#app-army .ent-off{font-size:12px;color:var(--muted);font-weight:600;margin-top:1px}
+#app-army .ent-note{font-size:13px;color:var(--muted);font-style:italic;margin-top:4px;white-space:pre-wrap;overflow-wrap:anywhere}
+#app-army .ent-edit{grid-column:1 / -1;display:grid;gap:6px}
+#app-army .ent-edit textarea{width:100%;box-sizing:border-box;min-height:70px;font:400 15px var(--body);color:var(--ink);background:#f7f7f7;border:2px solid var(--line);border-radius:6px;padding:9px 10px;resize:vertical}
+html[data-theme="dark"] #app-army .ent-edit textarea{background:#25201c}
 #app-army .del.light{color:#fff;width:32px;height:32px}
 #app-army .del.light:hover{background:rgba(0,0,0,.15)}
 #app-army .tag{font:700 11px var(--body);text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;border-radius:4px;background:var(--soft);color:var(--ink)}
@@ -860,12 +867,12 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   <section id="view-memo"><div id="memo-banner"></div><div class="list" id="list"></div></section>
   <section id="view-unit" hidden><div class="sheet" id="unit"></div></section>
   <section id="view-phases" hidden><div id="phase-banner"></div><div class="phases" id="phases"></div></section>
-  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.32.0 · MAJ 23-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p>
+  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.33.0 · MAJ 23-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p>
 </main>
 </div>
 <div id="app-home">
 <header class="bar"><div class="in top"><button class="back" id="home-back" type="button" aria-label="Retour" hidden><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><h1 id="home-title">WarCounter</h1><a class="hm hm-col" href="#collection" aria-label="Collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3l3 3-9 9-3-3z"/><path d="M9 12l-4 1-2 7 7-2 1-4"/></svg></a><a class="hm hm-map" href="#carte" aria-label="Carte des joueurs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a><a class="hm hm-acc" href="#compte" aria-label="Mon compte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a><a class="hm" href="#accueil" aria-label="Accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></a></div></header>
-<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.32.0 · MAJ 23-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
+<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.33.0 · MAJ 23-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
 </div>
 <div id="app-bs" hidden>
 
@@ -881,7 +888,7 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   </div>
 </header>
 
-<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.32.0 · MAJ 23-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
+<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.33.0 · MAJ 23-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
 
 <footer class="foot" id="foot" hidden>
   <div class="in">
@@ -903,7 +910,7 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   <a href="#parties" id="nav-parties"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="15" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/></svg><span>Parties</span></a>
 </div></nav>
 <script>
-window.WC_VERSION = "2.32.0";
+window.WC_VERSION = "2.33.0";
 window.WC_PHOTO = {}
 ;
 window.WC_FRN = {
@@ -1724,13 +1731,19 @@ window.WC_FIMG = {};
   const optList = (arr, sel, label) => arr.map(o => `<option value="${esc(o.id)}"${o.id === sel ? " selected" : ""}>${esc(label(o))}</option>`).join("");
   const unitLabel = u => `${nm(u)} (${u.pts} pts)`;
 
+  let noteOpen = "";
+  const ICON_PEN = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>`;
   function entRow(e, path, l){
     const F = fx(l), u = UF(F, e.u), tags = enhOn(l, e).map(o => o.x.en);
-    const canReinf = !u.hero && u.size > 1;
+    const canReinf = !u.hero && u.size > 1, open = noteOpen === editing + ":" + path;
     return `<div class="ent">
-      <div class="ent-main"><div class="ent-name">${esc(nm(u))}</div>
-        <div class="ent-meta">${sizeOf(l, e)} fig. · <b>${entryPts(l, e)} pts</b>${tags.map(t => ` <span class="tag gold">${esc(t)}</span>`).join("")}</div></div>
-      <button type="button" class="del" data-act="del" data-path="${path}" aria-label="Retirer ${esc(nm(u))}">${ICON_X}</button>
+      <div class="ent-main"><div class="ent-name">${esc(e.nick || nm(u))}</div>${e.nick ? `<div class="ent-off">${esc(nm(u))}</div>` : ""}
+        <div class="ent-meta">${sizeOf(l, e)} fig. · <b>${entryPts(l, e)} pts</b>${tags.map(t => ` <span class="tag gold">${esc(t)}</span>`).join("")}</div>
+        ${e.note && !open ? `<div class="ent-note">${esc(e.note)}</div>` : ""}</div>
+      <div class="ent-btns"><button type="button" class="del${open ? " on" : ""}" data-act="noteopen" data-path="${path}" aria-label="Renommer ou annoter ${esc(nm(u))}" aria-expanded="${open}">${ICON_PEN}</button>
+      <button type="button" class="del" data-act="del" data-path="${path}" aria-label="Retirer ${esc(nm(u))}">${ICON_X}</button></div>
+      ${open ? `<div class="ent-edit"><label class="lbl">Surnom</label><input type="text" data-act="nick" data-path="${path}" value="${esc(e.nick || "")}" placeholder="${esc(nm(u))}" maxlength="40" autocomplete="off">
+        <label class="lbl">Note</label><textarea data-act="note" data-path="${path}" maxlength="300" placeholder="Ex. bannière aimantée, vétérans de la dernière partie…">${esc(e.note || "")}</textarea></div>` : ""}
       ${canReinf ? `<div class="ent-opts"><label class="check"><input type="checkbox" data-act="reinf" data-path="${path}"${e.reinf ? " checked" : ""}> Renforcée (+${u.pts} pts)</label></div>` : ""}
       ${compsOf(F, u).map(c => `<div class="ent-opts"><label class="check"><input type="checkbox" data-act="comp" data-path="${path}" data-c="${esc(c.id)}"${(e.comp || []).includes(c.id) ? " checked" : ""}> Avec ${esc(c.en)} (0 pt, même entrée)</label></div>`).join("")}
     </div>`;
@@ -1911,7 +1924,8 @@ window.WC_FIMG = {};
       case "ror": if (t.value) l.ror = t.value; else delete l.ror; break;
       case "addreg": if (regCount(l) < MAX_REG) l.regiments.push({hero:null, cmd:[], units:[]}); break;
       case "delreg": l.regiments.splice(i, 1); break;
-      case "del": { const x = resolve(l, t.dataset.path); if (x.reg) { x.reg.hero = null; x.reg.cmd = []; } else x.arr.splice(x.idx, 1); break; }
+      case "del": { noteOpen = ""; const x = resolve(l, t.dataset.path); if (x.reg) { x.reg.hero = null; x.reg.cmd = []; } else x.arr.splice(x.idx, 1); break; }
+      case "noteopen": { const k = editing + ":" + t.dataset.path; noteOpen = noteOpen === k ? "" : k; break; }
       case "reinf": getEntry(l, t.dataset.path).reinf = t.checked; break;
       case "comp": { const x = getEntry(l, t.dataset.path), c = t.dataset.c; x.comp = (x.comp || []).filter(y => y !== c); if (t.checked) x.comp.push(c); break; }
       case "enh": { const k = t.dataset.t; if (t.value) l.enh[k] = {id:t.value, on:(l.enh[k] && l.enh[k].on) || ""}; else delete l.enh[k]; break; }
@@ -1938,6 +1952,15 @@ window.WC_FIMG = {};
   $("edit").addEventListener("click", onEdit);
   $("edit").addEventListener("change", onEdit);
   $("edit").addEventListener("input", e => {
+    const a = e.target.dataset && e.target.dataset.act;
+    if (a === "nick" || a === "note") {
+      const l = getList(editing); if (!l) return;
+      const x = getEntry(l, e.target.dataset.path); if (!x) return;
+      const v = e.target.value; if (v.trim()) x[a] = v; else delete x[a];
+      save();
+      if (a === "nick") { const r = e.target.closest(".ent"), n = r && r.querySelector(".ent-name"); if (n) n.textContent = v.trim() ? v : e.target.placeholder; }
+      return;
+    }
     if (e.target.id !== "lname") return;
     const l = getList(editing); if (!l) return;
     l.name = e.target.value; save();
@@ -5348,8 +5371,7 @@ window.WC_FIMG = {};
     ["carte","Carte des joueurs","Trouve des joueurs et des clubs près de chez toi.",'<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>'],
   ];
   const EXTRA = [
-    ["mailto:warcounter@proton.me?subject=%5BWarCounter%5D%20Retour","Signaler un bug / Suggestion","Envoie un e-mail pour faire remonter un souci ou une idée.",'<path d="M4 4h16v16H4z"/><path d="M4 8l8 5 8-5"/>'],
-    ["#avenir","Fonctionnalités à venir","Découvre ce qui arrive bientôt dans l'app.",'<path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/>']
+    ["mailto:warcounter@proton.me?subject=%5BWarCounter%5D%20Retour","Signaler un bug / Suggestion","Envoie un e-mail pour faire remonter un souci ou une idée.",'<path d="M4 4h16v16H4z"/><path d="M4 8l8 5 8-5"/>']
   ];
   function homeHtml(){
     return `<div class="welcome"><h2>Bienvenue sur WarCounter</h2><p>Ton compagnon pour Age of Sigmar.</p></div>
@@ -5367,23 +5389,6 @@ window.WC_FIMG = {};
   let deferredPrompt = null;
   window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferredPrompt = e; const b = $("direct-install"); if (b) b.hidden = false; });
   window.addEventListener("appinstalled", () => { deferredPrompt = null; const b = $("direct-install"); if (b) b.hidden = true; });
-  function roadmapHtml(){
-    const items = [
-      ["Notes personnalisées et renommage des unités", "Annoter et renommer tes unités pour coller à ton armée."],
-      ["Mode campagne PtG / Narratif", "Suivre une campagne Path to Glory ou narrative."],
-      ["Carte communautaire", "Trouver des joueurs, des associations, se localiser sur la map."]
-    ];
-    return `<div class="sup">
-      <div class="sup-hero">
-        <h2>Fonctionnalités à venir</h2>
-        <p>Voici ce qui est prévu pour améliorer WarCounter. L'ordre et les délais peuvent évoluer.</p>
-      </div>
-      <div class="panel"><div class="body">
-        <ul class="blk">${items.map(([t,d]) => `<li><b>${t}</b><br>${d}</li>`).join("")}</ul>
-      </div></div>
-      <p class="sup-thanks">Tu as une idée ?<br>Utilise le bouton <b>Signaler un bug / Suggestion</b> sur l'accueil.</p>
-    </div>`;
-  }
   function feedbackMailto(type, message){
     const subject = encodeURIComponent("[WarCounter] " + (type || "Retour"));
     const body = encodeURIComponent((message || "").trim() || "(Écris ton message ici)");
@@ -5721,7 +5726,7 @@ window.WC_FIMG = {};
     if (h.startsWith("regle-u-")) { const [fid, ...rest] = h.slice(8).split("~"); const F = FACTIONS.find(f => f.id === fid); const U = fid === "ar" ? (AORU[rest.join("~")] || {}).u : fid === "rr" ? RORU.find(u => u.id === rest.join("~")) : F && F.data && F.data.units.find(u => u.id === rest.join("~")); if (U) unitPage = {F, U}; }
     const rule = unitPage ? {en:nm(unitPage.U), unit:true} : fac ? {en:fac.en, fac:true} : h === "regle-renom" ? {en:"Régiments de renom", renom:true} : h === "regle-manifestations" ? {en:"Manifestations génériques", manif:true} : h.startsWith("regle-") ? RULES.find(r => r.id === h.slice(6)) : null;
     if (!(h === "" || h === "accueil" || h === "regles" || h === "installer" || h === "avenir" || h === "compte" || h === "confidentialite" || h === "carte" || rule)) return;
-    $("home-back").hidden = !rule && h !== "installer" && h !== "avenir" && h !== "compte" && h !== "confidentialite" && h !== "carte" && h !== "regles";
+    $("home-back").hidden = !rule && h !== "installer" && h !== "compte" && h !== "confidentialite" && h !== "carte" && h !== "regles";
     if (rule) {
       $("home-title").textContent = rule.en;
       $("home-view").innerHTML = `<div class="rules">${rule.unit ? unitSheet(unitPage.U) : rule.renom ? rorPage() : rule.manif ? manifPage() : rule.fac ? (fac.soon ? `<p class="hint">Faction en cours de construction. Ses règles, unités et warscrolls arriveront dans une prochaine mise à jour.</p>` : fac.data ? genFactionPage(fac.data) : factionPage()) : rule.core ? corePage(rule) : rule.bp ? bpPage() : rule.tac ? tacPage() : blocks(rule.blocks)}</div>`;
@@ -5733,9 +5738,6 @@ window.WC_FIMG = {};
     } else if (h === "confidentialite") {
       $("home-title").textContent = "Confidentialité";
       $("home-view").innerHTML = privacyHtml();
-    } else if (h === "avenir") {
-      $("home-title").textContent = "À venir";
-      $("home-view").innerHTML = roadmapHtml();
     } else if (h === "installer") {
       $("home-title").textContent = "Installer l'app";
       $("home-view").innerHTML = installHtml();
