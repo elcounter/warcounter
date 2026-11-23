@@ -864,7 +864,7 @@
   });
   function route(){
     const hash = decodeURIComponent(location.hash.slice(1));
-    if (hash === "parties" || hash === "" || hash === "accueil" || hash === "installer" || hash === "soutenir" || hash === "regles" || hash.startsWith("regle-")) return;
+    if (hash === "parties" || hash === "" || hash === "accueil" || hash === "installer" || hash === "regles" || hash.startsWith("regle-")) return;
     const S = scope(), F = S.F, unit = UF(F, hash) || S.units.find(u => u.id === hash), group = hash in GROUPS;
     let view = "memo";
     if (hash === "listes") view = "lists";
