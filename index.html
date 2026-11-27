@@ -852,16 +852,16 @@ html[data-theme="dark"] #app-home .pf-vis{background:#2e2823}
 html[data-theme="dark"] #app-home .pf-fold summary{border:1px solid #4a4038}
 html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#25201c}
 /* Rubriques de warscrolls par catégorie (couleur par type d'unité) */
-#app-home .ulist .ucat{display:flex;justify-content:space-between;align-items:center;margin:14px 0 4px;padding:6px 12px;border-radius:8px;font:700 13px var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--uc,#6b6259)}
-#app-home .ulist .ucat:first-child{margin-top:8px}
-#app-home .ulist .ucat small{font-size:12px;opacity:.85;letter-spacing:0}
-#app-home .ulist .ucat-hero{--uc:#a87a1e}
-#app-home .ulist .ucat-mon{--uc:#8e3420}
-#app-home .ulist .ucat-cav{--uc:#3d5f7a}
-#app-home .ulist .ucat-inf{--uc:#4f6b3a}
-#app-home .ulist .ucat-bete{--uc:#9a5a24}
-#app-home .ulist .ucat-mach{--uc:#55504c}
-#app-home .ulist .ucat-terr{--uc:#6a4f7a}
+#app-home .ulist .ucat,#coll .ucat{display:flex;justify-content:space-between;align-items:center;margin:14px 0 4px;padding:6px 12px;border-radius:8px;font:700 13px var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--uc,#6b6259)}
+#app-home .ulist .ucat:first-child,#coll .ucat:first-child{margin-top:8px}
+#app-home .ulist .ucat small,#coll .ucat small{font-size:12px;opacity:.85;letter-spacing:0}
+#app-home .ulist .ucat-hero,#coll .ucat-hero{--uc:#a87a1e}
+#app-home .ulist .ucat-mon,#coll .ucat-mon{--uc:#8e3420}
+#app-home .ulist .ucat-cav,#coll .ucat-cav{--uc:#3d5f7a}
+#app-home .ulist .ucat-inf,#coll .ucat-inf{--uc:#4f6b3a}
+#app-home .ulist .ucat-bete,#coll .ucat-bete{--uc:#9a5a24}
+#app-home .ulist .ucat-mach,#coll .ucat-mach{--uc:#55504c}
+#app-home .ulist .ucat-terr,#coll .ucat-terr{--uc:#6a4f7a}
 </style>
 <div id="app-army" hidden>
 <header class="bar">
@@ -878,12 +878,12 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   <section id="view-memo"><div id="memo-banner"></div><div class="list" id="list"></div></section>
   <section id="view-unit" hidden><div class="sheet" id="unit"></div></section>
   <section id="view-phases" hidden><div id="phase-banner"></div><div class="phases" id="phases"></div></section>
-  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.34.0 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p>
+  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.35.0 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p>
 </main>
 </div>
 <div id="app-home">
 <header class="bar"><div class="in top"><button class="back" id="home-back" type="button" aria-label="Retour" hidden><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><h1 id="home-title">WarCounter</h1><a class="hm hm-col" href="#collection" aria-label="Collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3l3 3-9 9-3-3z"/><path d="M9 12l-4 1-2 7 7-2 1-4"/></svg></a><a class="hm hm-map" href="#carte" aria-label="Carte des joueurs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a><a class="hm hm-acc" href="#compte" aria-label="Mon compte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a><a class="hm" href="#accueil" aria-label="Accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></a></div></header>
-<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.34.0 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
+<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.35.0 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
 </div>
 <div id="app-bs" hidden>
 
@@ -899,7 +899,7 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   </div>
 </header>
 
-<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.34.0 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
+<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.35.0 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
 
 <footer class="foot" id="foot" hidden>
   <div class="in">
@@ -1404,6 +1404,10 @@ window.WC_FIMG = {};
   const FAC_ORDER = Object.values(FX).sort((a, b) => a.en.localeCompare(b.en));
   const fx = l => (l && l.aor && FXA[l.aor] && FXA[l.aor].id === l.fac && FXA[l.aor]) || (l && FX[l.fac]) || FX.hashut;
   const UF = (F, id) => F.units.find(u => u.id === id);
+  // Catégories d'unités (mots-clés), dans l'ordre d'affichage ; une unité va dans la première catégorie qui lui correspond
+  const UKW = (u, k) => (u.kw || "").split(",").map(x => x.trim()).includes(k);
+  const UCATS = [["hero","Héros",u => u.hero && !u.terrain],["mon","Monstres",u => UKW(u, "MONSTRE")],["cav","Cavalerie",u => UKW(u, "CAVALERIE")],["inf","Infanterie",u => UKW(u, "INFANTERIE")],["bete","Bêtes",u => UKW(u, "BÊTE")],["mach","Machines de guerre",u => UKW(u, "MACHINE DE GUERRE")],["terr","Terrain de faction",u => u.terrain],["autre","Autres",() => true]];
+  const ucatOf = u => UCATS.find(c => c[2](u));
   // Unités à 0 pt prises avec une autre (Command Corps, Shadow Queen, compagnons…) : options de l'entrée parente
   const compsOf = (F, u) => u ? F.units.filter(x => x.with === u.id) : [];
   const withComps = (F, e) => { const c = compsOf(F, UF(F, e.u)); if (c.length) e.comp = c.map(x => x.id); return e; };
@@ -2128,12 +2132,12 @@ window.WC_FIMG = {};
     if (F) {
       const ids = Object.keys(C), U = F.units.filter(u => !ids.includes(u.id) && !u.with).sort((x, y) => nm(x).localeCompare(nm(y), "fr", {sensitivity:"base"}));
       h += collBar(collStats(collFac)) + `<label class="lbl" for="coll-add">Ajouter une unité</label>
-        <select id="coll-add"><option value="">Choisir…</option>${U.map(u => `<option value="${esc(u.id)}">${esc(nm(u))}${u.size > 1 ? ` (${u.size} fig.)` : ""}</option>`).join("")}</select>`;
+        <select id="coll-add"><option value="">Choisir…</option>${UCATS.map(([k, lab]) => { const G = U.filter(u => ucatOf(u)[0] === k); return G.length ? `<optgroup label="${lab}">${G.map(u => `<option value="${esc(u.id)}">${esc(nm(u))}${u.size > 1 ? ` (${u.size} fig.)` : ""}</option>`).join("")}</optgroup>` : ""; }).join("")}</select>`;
     }
     h += `</div></div>`;
     if (F) {
-      const rows = Object.entries(C).map(([id, c]) => [UF(F, id), c]).filter(([u]) => u).sort((x, y) => nm(x[0]).localeCompare(nm(y[0]), "fr", {sensitivity:"base"}));
-      h += rows.length ? `<div class="panel"><h3 class="sec"><span>Unités</span><span class="sec-r">${rows.length}</span></h3><div class="body">${rows.map(([u, c]) => `
+      const rows = Object.entries(C).map(([id, c]) => [UF(F, id), c]).filter(([u]) => u).sort((x, y) => UCATS.indexOf(ucatOf(x[0])) - UCATS.indexOf(ucatOf(y[0])) || nm(x[0]).localeCompare(nm(y[0]), "fr", {sensitivity:"base"}));
+      h += rows.length ? `<div class="panel"><h3 class="sec"><span>Unités</span><span class="sec-r">${rows.length}</span></h3><div class="body">${rows.map(([u, c], i) => `${!i || ucatOf(rows[i - 1][0])[0] !== ucatOf(u)[0] ? `<h4 class="ucat ucat-${ucatOf(u)[0]}"><span>${ucatOf(u)[1]}</span><small>${rows.filter(r => ucatOf(r[0])[0] === ucatOf(u)[0]).length}</small></h4>` : ""}
         <div class="cunit"><div class="cun"><b>${esc(nm(u))}</b><button type="button" class="del" data-cdel="${esc(u.id)}" aria-label="Retirer ${esc(nm(u))}">${ICON_X}</button></div>
           <div class="cnum">${["À peindre","En cours","Peintes"].map((lab, k) => `<div class="cst"><span>${lab}</span><div class="cstep"><button type="button" data-cu="${esc(u.id)}" data-ck="${k}" data-cd="-1" aria-label="${lab} : moins"${c[k] ? "" : " disabled"}>−</button><input type="number" min="0" inputmode="numeric" value="${c[k]}" data-cu="${esc(u.id)}" data-ck="${k}" aria-label="${lab}"><button type="button" data-cu="${esc(u.id)}" data-ck="${k}" data-cd="1" aria-label="${lab} : plus">+</button></div></div>`).join("")}</div>
           <div class="cbar sm"><span class="cp" style="width:${cSum(c) ? Math.round(c[2] * 100 / cSum(c)) : 0}%"></span><span class="ce" style="width:${cSum(c) ? Math.round(c[1] * 100 / cSum(c)) : 0}%"></span><span class="ca" style="width:${cSum(c) ? 100 - Math.round(c[2] * 100 / cSum(c)) - Math.round(c[1] * 100 / cSum(c)) : 0}%"></span></div></div>`).join("")}</div></div>`
