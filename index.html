@@ -851,6 +851,17 @@ html[data-theme="dark"] #app-home .pf-sug button{border-top:1px solid #4a4038;ba
 html[data-theme="dark"] #app-home .pf-vis{background:#2e2823}
 html[data-theme="dark"] #app-home .pf-fold summary{border:1px solid #4a4038}
 html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#25201c}
+/* Rubriques de warscrolls par catégorie (couleur par type d'unité) */
+#app-home .ulist .ucat{display:flex;justify-content:space-between;align-items:center;margin:14px 0 4px;padding:6px 12px;border-radius:8px;font:700 13px var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--uc,#6b6259)}
+#app-home .ulist .ucat:first-child{margin-top:8px}
+#app-home .ulist .ucat small{font-size:12px;opacity:.85;letter-spacing:0}
+#app-home .ulist .ucat-hero{--uc:#a87a1e}
+#app-home .ulist .ucat-mon{--uc:#8e3420}
+#app-home .ulist .ucat-cav{--uc:#3d5f7a}
+#app-home .ulist .ucat-inf{--uc:#4f6b3a}
+#app-home .ulist .ucat-bete{--uc:#9a5a24}
+#app-home .ulist .ucat-mach{--uc:#55504c}
+#app-home .ulist .ucat-terr{--uc:#6a4f7a}
 </style>
 <div id="app-army" hidden>
 <header class="bar">
@@ -867,12 +878,12 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   <section id="view-memo"><div id="memo-banner"></div><div class="list" id="list"></div></section>
   <section id="view-unit" hidden><div class="sheet" id="unit"></div></section>
   <section id="view-phases" hidden><div id="phase-banner"></div><div class="phases" id="phases"></div></section>
-  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.33.1 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p>
+  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.34.0 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p>
 </main>
 </div>
 <div id="app-home">
 <header class="bar"><div class="in top"><button class="back" id="home-back" type="button" aria-label="Retour" hidden><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><h1 id="home-title">WarCounter</h1><a class="hm hm-col" href="#collection" aria-label="Collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3l3 3-9 9-3-3z"/><path d="M9 12l-4 1-2 7 7-2 1-4"/></svg></a><a class="hm hm-map" href="#carte" aria-label="Carte des joueurs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a><a class="hm hm-acc" href="#compte" aria-label="Mon compte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a><a class="hm" href="#accueil" aria-label="Accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></a></div></header>
-<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.33.1 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
+<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.34.0 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
 </div>
 <div id="app-bs" hidden>
 
@@ -888,7 +899,7 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   </div>
 </header>
 
-<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.33.1 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
+<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.34.0 · MAJ 27-11-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
 
 <footer class="foot" id="foot" hidden>
   <div class="in">
@@ -5339,10 +5350,13 @@ window.WC_FIMG = {};
     const sec = s => `<details class="fold"><summary><span>${esc(s.title)}</span></summary><div class="fold-body">${s.items.map(i => i.abs.length === 1 && i.abs[0].n === i.n
         ? abCard({...i.abs[0], cost:i.pts ? "+" + i.pts + " pts" : i.abs[0].cost})
         : `${i.n !== "Battle Traits" ? `<h4 class="iname">${esc(i.n)}${i.pts ? ` · +${i.pts} pts` : ""}</h4>` : ""}${i.abs.map(abCard).join("")}`).join("")}</div></details>`;
-    const heroes = F.units.filter(u => u.hero && !u.terrain), others = F.units.filter(u => !u.hero && !u.terrain), terr = F.units.filter(u => u.terrain);
     const row = u => `<a class="urow" href="#regle-u-${F.id}~${u.id}"><span>${esc(nm(u))}</span><b>${u.pts} pts</b></a>`;
+    const kwHas = (u, k) => (u.kw || "").split(",").map(x => x.trim()).includes(k);
+    const CATS = [["hero","Héros",u => u.hero && !u.terrain],["mon","Monstres",u => kwHas(u, "MONSTRE")],["cav","Cavalerie",u => kwHas(u, "CAVALERIE")],["inf","Infanterie",u => kwHas(u, "INFANTERIE")],["bete","Bêtes",u => kwHas(u, "BÊTE")],["mach","Machines de guerre",u => kwHas(u, "MACHINE DE GUERRE")],["terr","Terrain de faction",u => u.terrain],["autre","Autres",() => true]];
+    const done = new Set(), byNm = (x, y) => nm(x).localeCompare(nm(y), "fr", {sensitivity:"base"});
+    const cats = CATS.map(([k, lab, f]) => { const L = F.units.filter(u => !done.has(u) && f(u)).sort(byNm); L.forEach(u => done.add(u)); return [k, lab, L]; }).filter(c => c[2].length);
     return `<details class="fold" open><summary><span>Warscrolls <small>· ${F.units.length} unités</small></span></summary><div class="fold-body ulist">
-        <h4 class="iname">Héros</h4>${heroes.map(row).join("")}<h4 class="iname">Unités</h4>${others.map(row).join("")}${terr.length ? `<h4 class="iname">Terrain de faction</h4>${terr.map(row).join("")}` : ""}</div></details>`
+        ${cats.map(([k, lab, L]) => `<h4 class="ucat ucat-${k}"><span>${lab}</span><small>${L.length}</small></h4>${L.map(row).join("")}`).join("")}</div></details>`
       + F.sections.map(sec).join("") + aorFold(F.id) + rorFold(F.id) + `<p class="hint">Données BSData, traduites en français.</p>`;
   }
   function bpPage(){
