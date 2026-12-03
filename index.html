@@ -658,6 +658,13 @@ html[data-theme="dark"] #app-army .ent-edit textarea{background:#25201c}
 #app-home .map{height:62vh;min-height:320px;border-radius:10px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.12);z-index:0}
 #app-home #map-fac{width:100%;padding:10px;border:1px solid #d6cfc3;border-radius:8px;font:15px var(--body);background:#fff}
 #app-home .mp{margin-top:6px}
+#app-home .plist{border-radius:12px;background:var(--card);box-shadow:0 1px 2px rgba(0,0,0,.12);overflow-x:auto}
+#app-home .plist table{width:100%;border-collapse:collapse;font:13px/1.35 var(--body)}
+#app-home .plist th{position:sticky;top:0;padding:9px 8px;text-align:left;font:600 12px var(--display);letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--bar)}
+#app-home .plist td{padding:8px;vertical-align:top;border-top:1px solid rgba(0,0,0,.08);word-break:break-word}
+#app-home .plist tbody tr:nth-child(even){background:rgba(0,0,0,.03)}
+html[data-theme="dark"] #app-home .plist{background:#25201c}
+html[data-theme="dark"] #app-home .plist td{border-top-color:rgba(255,255,255,.08)}
 #app-home .pf-new{margin:0;padding:8px 12px}
 @media (max-width:420px){.hm{width:34px}.hm svg{width:21px;height:21px}.hm-col+.hm,.hm-map+.hm,.hm-acc+.hm{margin-left:0}}
 
@@ -881,12 +888,12 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   <section id="view-memo"><div id="memo-banner"></div><div class="list" id="list"></div></section>
   <section id="view-unit" hidden><div class="sheet" id="unit"></div></section>
   <section id="view-phases" hidden><div id="phase-banner"></div><div class="phases" id="phases"></div></section>
-  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.37.0 · MAJ 03-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p>
+  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.37.1 · MAJ 03-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p>
 </main>
 </div>
 <div id="app-home">
 <header class="bar"><div class="in top"><button class="back" id="home-back" type="button" aria-label="Retour" hidden><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><h1 id="home-title">WarCounter</h1><a class="hm hm-col" href="#collection" aria-label="Collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3l3 3-9 9-3-3z"/><path d="M9 12l-4 1-2 7 7-2 1-4"/></svg></a><a class="hm hm-map" href="#carte" aria-label="Carte des joueurs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a><a class="hm hm-acc" href="#compte" aria-label="Mon compte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a><a class="hm" href="#accueil" aria-label="Accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></a></div></header>
-<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.37.0 · MAJ 03-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
+<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.37.1 · MAJ 03-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
 </div>
 <div id="app-bs" hidden>
 
@@ -902,7 +909,7 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   </div>
 </header>
 
-<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.37.0 · MAJ 03-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
+<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.37.1 · MAJ 03-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.<br>Warhammer Age of Sigmar est une marque de Games Workshop Ltd.<br>Données des unités issues de BSData (projet communautaire open source).</span></p></main>
 
 <footer class="foot" id="foot" hidden>
   <div class="in">
@@ -925,7 +932,7 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
 </div></nav>
 <script src="socles.js"></script>
 <script>
-window.WC_VERSION = "2.37.0";
+window.WC_VERSION = "2.37.1";
 window.WC_PHOTO = {}
 ;
 window.WC_FRN = {
@@ -5655,7 +5662,8 @@ window.WC_FIMG = {};
   }
   const mapHtml = () => `<div class="mapw"><p class="hint">Les joueurs qui ont choisi d'apparaître sur la carte, regroupés par ville. Pour y figurer : <a href="#compte">Mon compte</a>, puis Mon profil joueur.</p>
     <p class="map-total" id="map-info" aria-live="polite">Chargement des joueurs…</p>
-    <div id="map" class="map"></div></div>`;
+    <div id="map" class="map"></div>
+    <div id="map-list"></div></div>`;
   // Le profil est commun aux trois apps : ne garder que les factions Age of Sigmar
   const aos = L => { const ok = new Set(FACTIONS.map(f => f.en)); return (L || []).filter(f => ok.has(f)); };
   async function renderMap(){
@@ -5670,6 +5678,14 @@ window.WC_FIMG = {};
     const clubs = new Set(R.map(r => r.club).filter(Boolean)), nv = Object.keys(by).length;
     $("map-info").innerHTML = failed ? "Joueurs indisponibles : vérifie ta connexion à Internet."
       : `<b>${R.length}</b> joueur${R.length > 1 ? "s" : ""} sur la carte<small>${nv} ville${nv > 1 ? "s" : ""} · ${clubs.size} club${clubs.size > 1 ? "s" : ""}</small>`;
+    // Liste des joueurs sous la carte (triée par département 01 à 95, puis 971, 972…, puis ville et pseudo)
+    if (!failed && R.length) {
+      const dep = r => { const m = String(r.city || "").match(/\((\d{2,3}|2[AB])\)\s*$/i); if (!m) return 9999; const c = m[1].toUpperCase(); return c === "2A" ? 20.1 : c === "2B" ? 20.2 : +c; };
+      const S = [...R].sort((a, b) => dep(a) - dep(b) || String(a.city || "").localeCompare(String(b.city || ""), "fr") || String(a.pseudo || "").localeCompare(String(b.pseudo || ""), "fr"));
+      $("map-list").innerHTML = `<div class="plist"><table><thead><tr><th>Pseudo</th><th>Ville</th><th>Club</th></tr></thead><tbody>`
+        + S.map(r => `<tr><td><b>${esc(r.pseudo || "")}</b></td><td>${esc(r.city || "")}</td><td>${esc(r.club || "") || "–"}</td></tr>`).join("")
+        + `</tbody></table></div>`;
+    }
     // 2. Le fond de carte
     try { await loadLeaflet(); } catch(e) { if ($("map")) $("map").innerHTML = `<p class="hint">Carte indisponible : vérifie ta connexion à Internet.</p>`; return; }
     if (!$("map")) return;
