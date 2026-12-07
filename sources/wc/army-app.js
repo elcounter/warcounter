@@ -360,7 +360,7 @@
   const facOptions = (sel, ph) => (ph ? `<option value=""${sel ? "" : " selected"} disabled>${ph}</option>` : "") + FAC_ORDER.concat(FAC_SOON).sort((a, b) => a.en.localeCompare(b.en)).map(F => F.soon ? `<option value="" disabled>${esc(F.en)} (à venir)</option>` : `<option value="${F.id}"${F.id === sel ? " selected" : ""}>${esc(F.en)}</option>`).join("");
   function renderLists(){
     setTimeout(() => { listMsg = ""; }, 0);
-    const cards = state.lists.map(l => {
+    const cards = state.lists.slice().sort((a, b) => fx(a).en.localeCompare(fx(b).en) || (a.name || "").localeCompare(b.name || "")).map(l => {
       const v = validate(l), pts = listPts(l), f = formOf(l);
       return `<button type="button" class="lcard${l.id === state.active ? " on" : ""}" data-open="${esc(l.id)}">
         <span class="lc-top"><b>${esc(l.name || "Sans nom")}</b>${l.id === state.active ? `<span class="tag act">Active</span>` : ""}</span>
