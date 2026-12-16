@@ -500,8 +500,10 @@
       ${l.id === state.active ? `<p class="note gold">Liste active : le Mémo et les Phases affichent cette liste.</p>` : `<button type="button" class="btn primary" data-act="activate">Utiliser cette liste</button>`}
     </div></div>`;
 
+    const R0 = rorOf(l), casters = entries(l).map(o => UF(F, o.e.u)).concat(R0 ? rorUnits(R0).map(x => x.u) : []).filter(Boolean);
+    const has = {spells: casters.some(u => u.wizard), prayers: casters.some(u => u.priest)};
     const loreSel = (kind, label, none) => {
-      const L = F[kind]; if (!L.length) return "";
+      const L = F[kind]; if (!L.length || !has[kind]) return "";
       const cur = lore(l, kind);
       if (L.length === 1 && !none) return `<p class="hint">${label} : ${esc(L[0].en)} (inclus d'office).</p>`;
       return `<div><label class="lbl" for="lore-${kind}">${label}</label><select id="lore-${kind}" data-act="lore" data-k="${kind}">${none ? `<option value=""${!cur ? " selected" : ""}>Aucun</option>` : ""}${optList(L, cur && cur.id, o => o.en)}</select></div>`;
@@ -510,7 +512,7 @@
       ${F.formations.length ? `<div><label class="lbl" for="formation">Formation de bataille</label><select id="formation" data-act="formation"><option value="">Choisir…</option>${optList(F.formations, l.formation, o => o.en + (o.pts ? ` (+${o.pts} pts)` : ""))}</select>
       ${f ? `<p class="hint">${esc(f.abs.map(a => a.n).join(", "))}</p>` : ""}</div>` : `<p class="hint">Pas de formation de bataille en armée de renom.</p>`}
       ${loreSel("spells", "Domaine de sorts")}${loreSel("prayers", "Domaine de prières")}
-      ${!F.spells.length && !F.prayers.length ? `<p class="hint">Pas de domaine de sorts ni de prières pour cette faction.</p>` : ""}
+      ${!(F.spells.length && has.spells) && !(F.prayers.length && has.prayers) ? `<p class="hint">Domaines de sorts et de prières : ajoutés automatiquement dès que la liste contient un sorcier ou un prêtre.</p>` : ""}
     </div></div>`;
 
     l.regiments.forEach((r, i) => {
@@ -603,7 +605,8 @@
     out.push(`${l.name || "Sans nom"} ${listPts(l)}/${l.limit} pts`, "", F.base || F.en);
     if (F.aor) out.push(F.aor.en); else if (f) out.push(f.en);
     out.push("General's Handbook 2026-27", `Drops: ${drops(l)}`);
-    [["spells","Spell Lore"],["prayers","Prayer Lore"],["manifs","Manifestation Lore"]].forEach(([k, lab]) => { const x = lore(l, k); if (x) out.push(`${lab} - ${x.en}`); });
+    { const cs = entries(l).map(o => UF(F, o.e.u)).concat(rorOf(l) ? rorUnits(rorOf(l)).map(x => x.u) : []).filter(Boolean), ok = {spells: cs.some(u => u.wizard), prayers: cs.some(u => u.priest)}; ok.manifs = ok.spells || ok.prayers;
+    [["spells","Spell Lore"],["prayers","Prayer Lore"],["manifs","Manifestation Lore"]].forEach(([k, lab]) => { const x = ok[k] && lore(l, k); if (x) out.push(`${lab} - ${x.en}`); }); }
     if (tac.length) out.push("", "Battle Tactic Cards: " + tac.join(", "));
     l.regiments.forEach((r, i) => {
       out.push("", i === 0 ? "General's Regiment" : `Regiment ${i}`);
