@@ -492,6 +492,8 @@ html[data-theme="dark"] #app-army .ent-edit textarea{background:#25201c}
 #app-army .unit-link .badge{position:static;order:2;flex:none}
 #app-army #list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 #app-army #list .unit-link{aspect-ratio:1;display:grid;place-items:center;justify-content:center;align-content:center;text-align:center;padding:12px;border:0;border-radius:10px;background:var(--namebar);color:#fff;font:700 clamp(14px,4vw,17px)/1.25 var(--body);overflow-wrap:anywhere}
+#app-army #list .unit-link .u-ico{display:block;width:clamp(30px,11vw,48px);height:clamp(30px,11vw,48px);margin:0 auto 8px;color:#e9c96b}
+#app-army #list .unit-link .u-ico svg{display:block;width:100%;height:100%}
 #app-army #list .unit-link.has-ill{position:relative;overflow:hidden;padding:0;place-items:end stretch;align-content:end;justify-content:stretch;background:#fff;color:var(--ink);text-shadow:none}
 #app-army #list .unit-link.has-ill .ill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #app-army #list .unit-link.has-ill>span:last-child{position:relative;display:block;width:100%;box-sizing:border-box;padding:18px 6px 8px;background:linear-gradient(transparent,color-mix(in srgb,var(--card) 94%,transparent) 18px)}
@@ -921,12 +923,12 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   <section id="view-memo"><div id="memo-banner"></div><div class="list" id="list"></div></section>
   <section id="view-unit" hidden><div class="sheet" id="unit"></div></section>
   <section id="view-phases" hidden><div id="phase-banner"></div><div class="phases" id="phases"></div></section>
-  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br><span class="legal">Application créée par un fan avec 🤎</span><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.45.3 · MAJ 20-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.</span></p>
+  <p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br><span class="legal">Application créée par un fan avec 🤎</span><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.46.0 · MAJ 20-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.</span></p>
 </main>
 </div>
 <div id="app-home">
 <header class="bar"><div class="in top"><button class="back" id="home-back" type="button" aria-label="Retour" hidden><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button><h1 id="home-title">WarCounter</h1><a class="hm hm-col" href="#collection" aria-label="Collection"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3l3 3-9 9-3-3z"/><path d="M9 12l-4 1-2 7 7-2 1-4"/></svg></a><a class="hm hm-map" href="#carte" aria-label="Carte des joueurs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a><a class="hm hm-acc" href="#compte" aria-label="Mon compte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></a><a class="hm" href="#accueil" aria-label="Accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></a></div></header>
-<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br><span class="legal">Application créée par un fan avec 🤎</span><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.45.3 · MAJ 20-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.</span></p></main>
+<main class="in"><div id="home-view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br><span class="legal">Application créée par un fan avec 🤎</span><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.46.0 · MAJ 20-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.</span></p></main>
 </div>
 <div id="app-bs" hidden>
 
@@ -942,7 +944,7 @@ html[data-theme="dark"] #app-home #map-fac{border:1px solid #4a4038;background:#
   </div>
 </header>
 
-<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br><span class="legal">Application créée par un fan avec 🤎</span><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.45.3 · MAJ 20-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.</span></p></main>
+<main class="in"><div class="stack" id="view"></div><p class="copy"><button type="button" class="sup-link theme-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Mode sombre</span></button><br><span class="legal">Application créée par un fan avec 🤎</span><br>© 2026 elcounter. Tous droits réservés.<br>WarCounter version 2.46.0 · MAJ 20-12-2026<br><span class="legal">Application non officielle, non affiliée à Games Workshop.</span></p></main>
 
 <footer class="foot" id="foot" hidden>
   <div class="in">
@@ -2058,9 +2060,28 @@ window.WC_FA_IMG = {cities:"img/fa-cites-sigmar.webp", daughters:"img/fa-khaine.
   }
   const fold = x => String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   let memoQ = "";
-  function tile(F, id, name, army, badge, extra){
+  // Icônes d'unité (cases du Mémo), reprises de SpearCounter
+  const USVG = (b, f) => `<svg viewBox="0 0 24 24" aria-hidden="true"${f ? ' fill="currentColor"' : ' fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'}>${b}</svg>`;
+  const UICO = (() => { const SVG = USVG; return {
+    heros: SVG('<path d="M3 8l4.5 4L12 4.5 16.5 12 21 8l-2 9.5H5z"/><rect x="4.5" y="18.8" width="15" height="2.2" rx="1"/>', 1),
+    infanterie: SVG('<g transform="rotate(45 12 12)"><path d="M10.8 1.5h2.4l.8 13h-4z"/><rect x="6.5" y="14.5" width="11" height="2.2" rx="1"/><rect x="11" y="16.7" width="2" height="4"/><circle cx="12" cy="21.6" r="1.6"/></g>', 1),
+    cavalerie: SVG('<path d="M19.5 21.5H9.8l1-4.6c-1.9.4-3.9.1-5.6-1L3.6 14.8c-.6-.4-.8-1.2-.4-1.8l1.1-1.8 3.9-2.3L11 5.4 10.4 2l3 2c3.9.5 7.1 4.3 7.1 9z"/><circle cx="11.2" cy="8.6" r="1" fill="#fff"/>', 1),
+    tireurs: SVG('<path d="M7 3c7.5 3 7.5 15 0 18"/><path d="M7 3v18" stroke-width="1"/><path d="M3 12h16"/><path d="M16 9l3 3-3 3"/><path d="M3 12l-1-2M3 12l-1 2"/>'),
+    monstre: SVG('<path d="M5 3c3 5 3 12-1 18"/><path d="M11 2.5c3 6 3 13 0 19"/><path d="M17 3c3 5 3 12-1 18"/>', 0).replace('stroke-width="1.8"', 'stroke-width="2.6"'),
+    machine: SVG('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2"/><path d="M12 3v6.8M12 14.2V21M3 12h6.8M14.2 12H21M5.6 5.6l4.8 4.8M13.6 13.6l4.8 4.8M18.4 5.6l-4.8 4.8M10.4 13.6l-4.8 4.8"/>'),
+    bete: SVG('<ellipse cx="12" cy="16" rx="4.6" ry="4"/><ellipse cx="5.2" cy="10.5" rx="2" ry="2.6"/><ellipse cx="9.4" cy="6.2" rx="2" ry="2.7"/><ellipse cx="14.6" cy="6.2" rx="2" ry="2.7"/><ellipse cx="18.8" cy="10.5" rx="2" ry="2.6"/>', 1),
+    vol: SVG('<path d="M2 19C9 19 17 13 22 3c-1 6-3.5 10-7 12.5 2 0 3.6-.4 5-1.2-2.4 2.6-5.6 3.9-9 4.2 1.6.3 3 .4 4.4.2C12.3 20.4 6 21 2 19z"/>', 1),
+    terrain: SVG('<path d="M6 22V9h12v13z"/><path d="M5 9V4h2.5v2H10V4h4v2h2.5V4H19v5z"/><path d="M10.5 22v-4a1.5 1.5 0 0 1 3 0v4z" fill="#463931"/><rect x="11" y="11" width="2" height="3" rx="1" fill="#463931"/>', 1)
+  }; })();
+  const UTYPE_LBL = {heros:"Héros", monstre:"Monstre", machine:"Machine de guerre", cavalerie:"Cavalerie", bete:"Bête", vol:"Vol", tireurs:"Tireurs", infanterie:"Infanterie", terrain:"Terrain de faction"};
+  const ukwIs = (u, k) => (u.kw || "").split(",").map(x => x.trim()).includes(k);
+  const uType = u => u.terrain ? "terrain" : u.hero ? "heros" : ukwIs(u, "MONSTRE") ? "monstre" : ukwIs(u, "MACHINE DE GUERRE") ? "machine"
+    : ukwIs(u, "CAVALERIE") ? "cavalerie" : ukwIs(u, "BÊTE") ? "bete" : ukwIs(u, "VOL") ? "vol"
+    : (u.weapons || []).some(w => w.range && w.range !== "Mêlée") ? "tireurs" : "infanterie";
+  const uIco = u => { const t = uType(u); return `<span class="u-ico" role="img" aria-label="${UTYPE_LBL[t]}" title="${UTYPE_LBL[t]}">${UICO[t]}</span>`; };
+  function tile(F, id, name, army, badge, extra, ico){
     const p = F.photo(id), ri = army && !p ? WC_RU_IMG[id] : "";
-    return `<button type="button" class="unit-link${army ? " army-link" : ""}${p ? " has-photo" : ""}${ri ? " has-ill" : ""}" data-id="${esc(id)}" data-s="${esc(fold([name].concat(extra || []).join(" ")))}"${p ? ` style="--img:url('${p}')"` : ""}>${ri ? `<img class="ill" src="${ri}" alt="" loading="lazy">` : ""}${badge ? `<span class="badge">${badge}</span>` : ""}<span>${esc(name)}</span></button>`;
+    return `<button type="button" class="unit-link${army ? " army-link" : ""}${p ? " has-photo" : ""}${ri ? " has-ill" : ""}" data-id="${esc(id)}" data-s="${esc(fold([name].concat(extra || []).join(" ")))}"${p ? ` style="--img:url('${p}')"` : ""}>${ri ? `<img class="ill" src="${ri}" alt="" loading="lazy">` : ""}${badge ? `<span class="badge">${badge}</span>` : ""}${ico && !p ? ico : ""}<span>${esc(name)}</span></button>`;
   }
   function renderMemo(){
     const s = scope();
@@ -2074,7 +2095,7 @@ window.WC_FA_IMG = {cities:"img/fa-cites-sigmar.webp", daughters:"img/fa-khaine.
     if (GV()) $("memo-banner").innerHTML = gvBanner(s.l ? "Mémo de sa liste" : "Mémo de sa faction", s.F);
     $("memo-banner").insertAdjacentHTML("beforeend", `<input type="search" class="msearch" id="memo-q" placeholder="Rechercher une unité, une aptitude, un mot-clé…" value="${esc(memoQ)}" autocomplete="off">`);
     $("list").innerHTML = groupsFor(s).map(g => tile(s.F, g.id, g.en, true, "", gab(g.id).map(a => a.n))).join("") +
-      s.units.map(u => tile(s.F, u.id, nm(u), false, s.l && s.count(u.id) > 1 ? "×" + s.count(u.id) : "", u.abilities.map(a => a.n).concat([u.kw, u.en]))).join("") +
+      s.units.map(u => tile(s.F, u.id, nm(u), false, s.l && s.count(u.id) > 1 ? "×" + s.count(u.id) : "", u.abilities.map(a => a.n).concat([u.kw, u.en]), uIco(u))).join("") +
       `<p class="nores" id="memo-none" hidden>Aucun résultat.</p>`;
     filterMemo();
   }
